@@ -1,0 +1,193 @@
+# Notes
+
+## App
+- [From React to React Native](https://ssarcandy.tw/2017/02/02/from-react-to-react-native/index.html)
+- [從0到100打造一個 React Native boilerplate](https://www.gitbook.com/book/noootown/deeperience-react-native-boilerplate/details)
+- [什么是开发 App 的正确步骤?](http://www.jianshu.com/p/4ef3d3737661)
+- [写给iOS开发者的React Native学习路线](http://blog.talisk.cn/blog/2016/08/13/RN-Learning-path-for-iOS-developer/)
+- [React Native in 24 Hours](http://blog.techbridge.cc/2016/11/10/react-native-in-24-hours/)
+- [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
+
+## Front end
+- [ES6 Features](https://codetower.github.io/es6-features/)
+- [如何提升页面渲染效率](http://icodeit.org/2017/02/frontend-page-performance-tuning/)
+- [从Chrome源码看浏览器如何构建DOM树](https://zhuanlan.zhihu.com/p/24911872)
+- [前端优化不完全指南](https://aotu.io/notes/2016/03/16/optimization/)
+- [大型网站技术架构-入门梳理](http://brianway.github.io/2017/01/18/reading-note-architecture-design/)
+- [一看就懂的前端開發環境建置入門教學](http://blog.kdchang.cc/2016/11/05/how-to-establish-modern-front-end-development-environment-tutorial/)
+- [logging errors client side apps](https://www.sitepoint.com/logging-errors-client-side-apps/)
+- [大型前端專案的架構](https://medium.com/@benzwjian/%E5%A4%A7%E5%9E%8B%E5%89%8D%E7%AB%AF%E5%B0%88%E6%A1%88%E7%9A%84%E6%9E%B6%E6%A7%8B-cc235aacced0#.ukyoudy3z)
+- [WebApp问题整理](http://www.devdylan.cn/2016/11/22/WebApp%E9%97%AE%E9%A2%98%E6%95%B4%E7%90%86/)
+- [Full-stack development is alive and well. And for good reasons.](https://medium.freecodecamp.com/full-stack-between-reality-and-wishful-thinking-43110005f2a2#.wnk7go7bl)
+- [Saving the internet 2000 terabytes a day: fixing Font Awesome's fonts](https://pixelambacht.nl/2016/font-awesome-fixed/)
+
+#### html and css
+- [傾囊相授 ! MUKI 的 RWD 入門與實戰課程分享](http://muki.tw/tech/responsive-web-design/)
+- [CSS 魔術師 Houdini API 介紹](http://blog.techbridge.cc/2017/05/23/css-houdini/)
+- [與 CSS Grid 的第一次接觸](http://blog.techbridge.cc/2017/02/03/css-grid-intro/)
+- [The Holy Grail Layout with CSS Grid](https://bitsofco.de/holy-grail-layout-css-grid/)
+- [Intro to HTML and CSS](https://www.udacity.com/course/intro-to-html-and-css--ud304)
+- [Responsive Web Design Fundamentals](https://www.udacity.com/course/responsive-web-design-fundamentals--ud893)
+- [Responsive Images](https://www.udacity.com/course/responsive-images--ud882)
+- [HTML5 Canvas](https://www.udacity.com/course/html5-canvas--ud292)
+- [能使用html/css解决的问题就不要使用JS](http://yincheng.site/using-html-css-instead-of-js)
+- [Twitter’s Heart Animation in Full CSS](https://blog.prototypr.io/twitter-s-heart-animation-in-full-css-b1c00ca5b774#.64cmz35i3)
+- [cssreference](http://cssreference.io/)
+- [CSSCONF ASIA SINGAPORE 2016](http://muwinwsky.blogspot.tw/2016/11/cssconf-asia-singapore-2016.html)
+- [再谈ie浏览器兼容问题](http://jartto.wang/2016/12/06/talk-about-ie-compatible-over-again/)
+- [第三届 CSS 开发者大会笔记](http://www.jianshu.com/p/c17ef1195543)
+- [[POST] Introduction for 《Pokédex in CSS grid》](https://github.com/Rplus/rplus.github.io/issues/38)
+
+#### javascript
+- [Elements of JavaScript Style](https://medium.com/javascript-scene/elements-of-javascript-style-caa8821cb99f)
+- [該來理解 JavaScript 的原型鍊了](http://blog.techbridge.cc/2017/04/22/javascript-prototype/)
+- [JavaScript 操作瀏覽器歷史紀錄、修改網址與上一頁事件（SPA 必備）](https://coder.tw/?p=7243)
+- [5 Brilliant Ways to Lazy Load Images For Faster Page Loads](http://blog.dynamicdrive.com/5-brilliant-ways-to-lazy-load-images-for-faster-page-loads/)
+- [JavaScript 101 快速入門教學](http://blog.techbridge.cc/2017/01/14/javascript101-tutorial/)
+- [JavaScript Basics](https://www.udacity.com/course/javascript-basics--ud804)
+- [Intro to jQuery](https://www.udacity.com/course/intro-to-jquery--ud245)
+- [Intro to AJAX](https://www.udacity.com/course/intro-to-ajax--ud110)
+- [Object-Oriented JavaScript](https://www.udacity.com/course/object-oriented-javascript--ud015)
+- [JavaScript Design Patterns](https://www.udacity.com/course/javascript-design-patterns--ud989)
+- [JavaScript Testing](https://www.udacity.com/course/javascript-testing--ud549)
+- [JavaScript Promises](https://www.udacity.com/course/javascript-promises--ud898)
+- [2016年盤點開發者需要了解的javascript技能](https://read01.com/5OOe7d.html)
+- [5 Typical JavaScript Interview Exercises](https://www.sitepoint.com/5-typical-javascript-interview-exercises/)
+
+#### React
+- [React Conf 2017](https://hackmd.io/p/HJhD04uil#/)
+- [react-quick-tutorial](https://github.com/shiningjason1989/react-quick-tutorial)
+- [react-server-sider-render](http://blog.techbridge.cc/2016/08/27/react-redux-immutablejs-node-server-isomorphic-tutorial/)
+- [從零開始學 ReactJS（ReactJS 101）](https://github.com/kdchang/reactjs101)
+- [为你定制的 React 学习路线](http://gold.xitu.io/entry/578375b85bbb5000610cc247?utm_source=gold-miner&utm_medium=readme&utm_campaign=github)
+
+###### redux
+- [Build Yourself a Redux](https://zapier.com/engineering/how-to-build-redux/)
+- [Redux 中文文档](http://cn.redux.js.org/)
+
+#### Relay
+- [Getting Started with React, GraphQL and Relay (Part 2 of 2)](https://www.sitepoint.com/react-graphql-and-relay-part-2-of-2/)
+- [Relay 102:Mutations](https://medium.com/@clayallsopp/relay-102-mutations-d8b471a4730e#.fcwpe3u1j)
+- [GraphQL Mutations](https://medium.com/@HurricaneJames/graphql-mutations-fb3ad5ae73c4#.rc4y76kql)
+
+## Back end
+- [我遇過的最難的 Cookie 問題](http://blog.techbridge.cc/2017/03/24/difficult-problem-of-cookie/)
+- [讓我們來談談 CSRF](http://blog.techbridge.cc/2017/02/25/csrf-introduction/)
+- [一个经验证可落地的秒杀系统实践思路](http://mp.weixin.qq.com/s?__biz=MzA5Nzc4OTA1Mw==&mid=2659598511&idx=1&sn=5267113160f0da7c2d11d2ab4ffc5b8c)
+
+#### Restful API
+- [跟着 Github 学习 Restful HTTP API 设计](http://cizixs.com/2016/12/12/restful-api-design-guide)
+- [从达标到卓越 —— API 设计之道](http://taobaofed.org/blog/2017/02/16/a-guide-to-api-design/index.html)
+- [RESTful架构风格下的4大常见安全问题](http://insights.thoughtworkers.org/security-issues-in-restful/)
+- [Restful API 中的错误处理](http://scarletsky.github.io/2016/11/30/error-handling-in-restful-api/)
+
+#### GraphQL
+- [A BEGINNER'S GUIDE TO RELAY MUTATIONS](http://blog.pathgather.com/blog/a-beginners-guide-to-relay-mutations)
+- [Introduction to GraphQL](http://graphql.org/learn/)
+- [如何實作 GraphQL API](https://rhadow.github.io/2015/09/07/graphql-server-with-mongoose/)
+- [Why GraphQL is the future](https://dev-blog.apollodata.com/why-graphql-is-the-future-3bec28193807#.vtp4x0typ)
+- [graphql mutations](https://medium.com/@HurricaneJames/graphql-mutations-fb3ad5ae73c4#.yzkkzdh8e)
+- [一些 React-Relay 探索中的 Debug经验](http://react-china.org/t/react-relay-debug/3365)
+
+## Database
+- [後端軟體工程工具箱：資料庫/SQL/ORM篇](http://blog.techbridge.cc/2017/05/06/back-end-engineer-toolbox-database-sql-orm/)
+- [Install MongoDB on Mac](https://gist.github.com/adamgibbons/cc7b263ab3d52924d83b)
+
+## node.js
+- [非同步程式碼之霧：Node.js 的事件迴圈與 EventEmitter](https://simeneer.blogspot.tw/2016/09/nodejs-eventemitter.html)
+- [[Node.js] 用 mocha 做單元測試並整合 Travis-CI](http://larry850806.github.io/2016/10/02/mocha-travis-ci/)
+
+#### ECMAScript
+- [es6 入門](http://es6.ruanyifeng.com/)
+
+## Docker
+- [Docker](https://philipzheng.gitbooks.io/docker_practice/content/repository/dockerhub.html)
+- [portainer](https://github.com/portainer/portainer)
+- [Docker —— 從入門到實踐](https://www.gitbook.com/book/philipzheng/docker_practice/details)
+
+## Machine learning
+- [如何使用 Python 學習機器學習（Machine Learning）](http://blog.techbridge.cc/2017/04/08/how-to-mastering-machine-learning-with-python/)
+- [機器學習動手玩：給新手的教學](https://github.com/BirkhoffLee/have-fun-with-machine-learning-zhtw/blob/master/README_zh-tw.md)
+- [用俠盜獵車手來訓練 AI 開車成真](http://technews.tw/2017/01/13/using-grand-theft-auto-to-train-ai-how-to-drive/)
+- [Google靠AI技術壓縮影像容量 提升網頁存取效率](https://www.cool3c.com/article/118361)
+- [普渡大学创造 DeepHand，用深度学习开发 AR 新技术](http://www.leiphone.com/news/201611/YfopV6SD27xE53QQ.html)
+- [MuGo](https://github.com/brilee/MuGo)
+- [Mario run in AI](https://www.facebook.com/photo.php?fbid=1137346203000390&set=a.306808362720849.74273.100001750623832&type=3&theater)
+- [MIT人工智能算法披露：我们如何用 200 万张图片预见 1.5 秒后的世界？](http://www.leiphone.com/news/201611/45MjyaIhqRo8AbFg.html)
+
+## Bot
+#### Line bot
+
+- [透過 Imgur api 及 Google Cloud Functions 架構超簡易 Line 回圖機器人, 連圖片流量費用都省了！](https://simonhsu.blog/2017/04/06/%E9%80%8F%E9%81%8E-imgur-api-%E5%8F%8A-google-cloud-functions-%E6%9E%B6%E6%A7%8B%E8%B6%85%E7%B0%A1%E6%98%93-line-%E5%9B%9E%E5%9C%96%E6%A9%9F%E5%99%A8%E4%BA%BA-%E9%80%A3%E5%9C%96%E7%89%87%E6%B5%81/)
+- [Messaging API](https://devdocs.line.me/en/)
+- [用 Serverless 介接 LINE bot API](https://medium.com/technology-coding/%E7%94%A8-serverless-%E4%BB%8B%E6%8E%A5-line-bot-api-e46f172e8028#.6ph1h465g)
+
+#### Facebook bot
+- [Messenger Platform](https://developers.facebook.com/docs/messenger-platform)
+
+#### Slack bot
+- [Bot users](https://api.slack.com/bot-users)
+- [slack](https://www.npmjs.com/package/slack)
+
+#### Example
+- [MyKAI](http://kasisto.com/mykai/)
+
+## Security
+- [How to check if your Linux server is under DDOS Attack?](https://www.hivelocity.net/kb/how-to-check-if-your-linux-server-is-under-ddos-attack/)
+- [Web 資訊安全（Security）簡明入門教學指南](http://blog.kdchang.cc/2016/10/10/web-security-tutorial-introduction/)
+
+## Data visualization
+- [ggraph](https://gransk.com/ggraph.html)
+- [Best Data Visualization Projects of 2016](http://flowingdata.com/2016/12/29/best-data-visualization-projects-of-2016/)
+
+## UI & UX
+- [Designing for VR | A Beginners Guide](https://blog.prototypr.io/designing-for-vr-a-beginners-guide-d2fe37902146)
+- [Form Design for Complex Applications](https://uxdesign.cc/form-design-for-complex-applications-d8a1d025eba6#.2bv7p5rvi)
+- [Design for internationalization](https://medium.com/dropbox-design/design-for-internationalization-24c12ea6b38f#.xiwn7k8wm)
+- [服務設計的未來](http://conversionlab.co/2017/01/06/future-of-service-design/)
+- [Material design](https://material.google.com/)
+- [Mobile Form Usability](https://uxplanet.org/mobile-form-usability-2279f672917d#.fd0iapu7b)
+- [i want hue](http://tools.medialab.sciences-po.fr/iwanthue/)
+- [Dos and don'ts on designing for accessibility](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
+- [[译]Medium 是如何优化图片加载的](http://www.jackpu.com/medium-shi-ru-he-zuo-tu-pian-jia-zai-de/)
+- [17 web design trends for 2016](https://blog.prototypr.io/17-web-design-trends-for-2016-39d775bdf091#.xj1co7oel)
+- [Designing a Mobile (Learning) Experience](https://blog.prototypr.io/designing-a-mobile-learning-experience-1d976f9d27a4#.brz0leb69)
+- [A Primer on the Essential Elements of Successful UX](https://speckyboy.com/essential-elements-successful-ux/)
+
+## Allpay
+- [歐付寶全方位金流 介接技術文件](https://www.allpay.com.tw/Content/files/allpay_011.pdf)
+- [串接教學](https://developers.allpay.com.tw/Download/Summary)
+- [廠商管理後台](https://vendor-stage.allpay.com.tw/)
+
+## PayPal
+- [REST SDK Quickstart Guide](https://developer.paypal.com/docs/api/quickstart/)
+- [快速結帳 快速上手指南](https://www.paypal-marketing.com/paypal/html/partner/tw/zh/RS/PayPal_Express_Checkout_Integration_Guide.pdf)
+
+## Sources
+- [Gold miner](https://github.com/xitu/gold-miner)
+- [TECHBRIDGE WEEKLY 技術週刊](http://weekly.techbridge.cc/)
+- [Awsome-Front-End-learning-resource](https://github.com/helloqingfeng/Awsome-Front-End-learning-resource)
+- [awesome](https://github.com/sindresorhus/awesome)
+- [hsuting medium](https://medium.com/@hsuting0106)
+
+## Tools
+#### [Zeplin](https://zeplin.io/)
+Use to communicate with `designer`.
+
+#### [sqlitebrowser](http://sqlitebrowser.org/)
+Use to edit `sqlite`.
+
+#### [postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop)
+Use to test api server.
+
+## Other
+- [為什麼瀏覽器 user-agent string 總是包含 Mozilla/5.0 ?](http://yulun.me/2013/mozilla5-0-always-user-agent-string/index.html)
+- [Roadmap to becoming a web developer in 2017](https://github.com/kamranahmedse/developer-roadmap)
+- [也许，这样理解HTTPS更容易](https://showme.codes/2017-02-20/understand-https/)
+- [9 兆次演算碰撞達成！Google 攻破 SHA-1 加密技術](https://technews.tw/2017/02/24/the-first-sha1-collision/)
+- [一次dns缓存引发的惨案](http://www.ityouknow.com/%E4%BC%98%E5%8C%96/2017/02/09/%E4%B8%80%E6%AC%A1dns%E7%BC%93%E5%AD%98%E5%BC%95%E5%8F%91%E7%9A%84%E6%83%A8%E6%A1%88.html)
+- [Using SSH Connect to Windows Vmware Ubuntu](http://michaelhsu.tw/2014/03/15/vmware-port-forwarding/)
+- [Things you probably didn’t know you could do with Chrome’s Developer Console](https://medium.freecodecamp.com/10-tips-to-maximize-your-javascript-debugging-experience-b69a75859329#.o7ccosr98)
+- [HTTP 淺談，使用 PostMan 操作](http://blog.twsiyuan.com/2016/09/brief-talk-on-http-using-postman.html)
+- [全球HTTPS时代已来，你跟上了吗？](https://jaq.alibaba.com/community/art/show?articleid=621)
+- [超完整的Chrome浏览器客户端调试大全](http://www.igeekbar.com/igeekbar/post/156.htm)
