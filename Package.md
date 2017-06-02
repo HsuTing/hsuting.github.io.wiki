@@ -139,9 +139,10 @@ istanbul cover _mocha -- -R spec
 
   | Name | Usage |
   |:----:|-------|
-  | babel-preset-latest | |
+  | babel-preset-env | |
   | babel-preset-stage-0 | |
   | babel-preset-react | Use to compile react files. |
+  | babel-polyfill | Can use `async` and `await`. |
 
 - Plugins
 
