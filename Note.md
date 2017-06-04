@@ -71,6 +71,7 @@
 - [GraphQL Mutations](https://medium.com/@HurricaneJames/graphql-mutations-fb3ad5ae73c4#.rc4y76kql)
 
 ## Back end
+- [Python Web Flask 實戰開發教學 - 簡介與環境建置](http://blog.techbridge.cc/2017/06/03/python-web-flask101-tutorial-introduction-and-environment-setup/)
 - [我遇過的最難的 Cookie 問題](http://blog.techbridge.cc/2017/03/24/difficult-problem-of-cookie/)
 - [讓我們來談談 CSRF](http://blog.techbridge.cc/2017/02/25/csrf-introduction/)
 - [一个经验证可落地的秒杀系统实践思路](http://mp.weixin.qq.com/s?__biz=MzA5Nzc4OTA1Mw==&mid=2659598511&idx=1&sn=5267113160f0da7c2d11d2ab4ffc5b8c)
@@ -181,6 +182,7 @@ Use to edit `sqlite`.
 Use to test api server.
 
 ## Other
+- [An open-source web platform for the new President of France](https://symfony.com/blog/an-open-source-web-platform-for-the-new-president-of-france)
 - [為什麼瀏覽器 user-agent string 總是包含 Mozilla/5.0 ?](http://yulun.me/2013/mozilla5-0-always-user-agent-string/index.html)
 - [Roadmap to becoming a web developer in 2017](https://github.com/kamranahmedse/developer-roadmap)
 - [也许，这样理解HTTPS更容易](https://showme.codes/2017-02-20/understand-https/)
