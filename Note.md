@@ -9,6 +9,7 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [从 Bundle 文件看 Webpack 模块机制](https://zhuanlan.zhihu.com/p/25954788)
 - [ES6 Features](https://codetower.github.io/es6-features/)
 - [如何提升页面渲染效率](http://icodeit.org/2017/02/frontend-page-performance-tuning/)
 - [从Chrome源码看浏览器如何构建DOM树](https://zhuanlan.zhihu.com/p/24911872)
