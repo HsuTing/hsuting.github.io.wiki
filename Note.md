@@ -9,6 +9,7 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [Chrome Dev Tools 開發者工具實用功能整理](https://pjchender.blogspot.tw/2017/06/chrome-dev-tools.html)
 - [从 Bundle 文件看 Webpack 模块机制](https://zhuanlan.zhihu.com/p/25954788)
 - [ES6 Features](https://codetower.github.io/es6-features/)
 - [如何提升页面渲染效率](http://icodeit.org/2017/02/frontend-page-performance-tuning/)
@@ -183,6 +184,7 @@ Use to edit `sqlite`.
 Use to test api server.
 
 ## Other
+- [循序漸進理解 HTTP Cache 機制](http://blog.techbridge.cc/2017/06/17/cache-introduction/)
 - [一看就懂的 React ES5、ES6+ 常見用法對照表](http://blog.techbridge.cc/2016/04/04/react-react-native-es5-es6-cheat-sheet/)
 - [An open-source web platform for the new President of France](https://symfony.com/blog/an-open-source-web-platform-for-the-new-president-of-france)
 - [為什麼瀏覽器 user-agent string 總是包含 Mozilla/5.0 ?](http://yulun.me/2013/mozilla5-0-always-user-agent-string/index.html)
