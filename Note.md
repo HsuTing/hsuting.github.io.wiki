@@ -1,6 +1,7 @@
 # Notes
 
 ## App
+- [在 Android 中集成 React Native 的经验分享](http://tech.glowing.com/cn/react_native_practice_on_android/)
 - [From React to React Native](https://ssarcandy.tw/2017/02/02/from-react-to-react-native/index.html)
 - [從0到100打造一個 React Native boilerplate](https://www.gitbook.com/book/noootown/deeperience-react-native-boilerplate/details)
 - [什么是开发 App 的正确步骤?](http://www.jianshu.com/p/4ef3d3737661)
@@ -9,6 +10,7 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [Connect: behind the front-end experience](https://stripe.com/blog/connect-front-end-experience)
 - [Chrome Dev Tools 開發者工具實用功能整理](https://pjchender.blogspot.tw/2017/06/chrome-dev-tools.html)
 - [从 Bundle 文件看 Webpack 模块机制](https://zhuanlan.zhihu.com/p/25954788)
 - [ES6 Features](https://codetower.github.io/es6-features/)
@@ -144,6 +146,7 @@
 - [Best Data Visualization Projects of 2016](http://flowingdata.com/2016/12/29/best-data-visualization-projects-of-2016/)
 
 ## UI & UX
+- [Essential Color Tools for UX Designers](https://uxplanet.org/essential-color-tools-for-ux-designers-530036eaf9ae)
 - [Designing for VR | A Beginners Guide](https://blog.prototypr.io/designing-for-vr-a-beginners-guide-d2fe37902146)
 - [Form Design for Complex Applications](https://uxdesign.cc/form-design-for-complex-applications-d8a1d025eba6#.2bv7p5rvi)
 - [Design for internationalization](https://medium.com/dropbox-design/design-for-internationalization-24c12ea6b38f#.xiwn7k8wm)
