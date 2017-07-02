@@ -10,6 +10,7 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [前端性能優化與 SEO](https://medium.com/@Negaihoshi/%E5%89%8D%E7%AB%AF%E6%80%A7%E8%83%BD%E5%84%AA%E5%8C%96%E8%88%87-seo-e7173108088f)
 - [Connect: behind the front-end experience](https://stripe.com/blog/connect-front-end-experience)
 - [Chrome Dev Tools 開發者工具實用功能整理](https://pjchender.blogspot.tw/2017/06/chrome-dev-tools.html)
 - [从 Bundle 文件看 Webpack 模块机制](https://zhuanlan.zhihu.com/p/25954788)
