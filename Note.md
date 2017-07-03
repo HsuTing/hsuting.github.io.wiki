@@ -188,6 +188,7 @@ Use to edit `sqlite`.
 Use to test api server.
 
 ## Other
+- [How Much Should I Charge](http://www.njcreatives.org/how_much_should_i_charge/)
 - [接案！我要怎麼報價？](https://blog.akanelee.me/2017/06/15/how-to-calculate-your-offer/)
 - [循序漸進理解 HTTP Cache 機制](http://blog.techbridge.cc/2017/06/17/cache-introduction/)
 - [一看就懂的 React ES5、ES6+ 常見用法對照表](http://blog.techbridge.cc/2016/04/04/react-react-native-es5-es6-cheat-sheet/)
