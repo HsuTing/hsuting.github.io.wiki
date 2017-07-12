@@ -14,6 +14,18 @@
 - Remember that you must to add all functions to this `container`.
 - The variables in `createPaginationContainer` which you use must be add in `QueryRenderer`.
 - Need to add `pageInfo` in query.
+- Add those:
+
+  ```js
+  shouldComponentUpdate() {
+    return !this.props.relay.isLoading();
+  }
+
+  componentWillReceiveProps(nextProps) {
+    if(JSON.stringify(this.props.news) !== JSON.stringify(nextProps.news))
+      this.forceUpdate();
+  }
+  ```
 
 #### Use `relay`
 
