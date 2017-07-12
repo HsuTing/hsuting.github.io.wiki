@@ -22,7 +22,7 @@
   }
 
   componentWillReceiveProps(nextProps) {
-    if(JSON.stringify(this.props.news) !== JSON.stringify(nextProps.news))
+    if(JSON.stringify(this.props.data) !== JSON.stringify(nextProps.data))
       this.forceUpdate();
   }
   ```
