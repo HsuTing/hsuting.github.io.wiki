@@ -44,6 +44,9 @@
 - [[POST] Introduction for 《Pokédex in CSS grid》](https://github.com/Rplus/rplus.github.io/issues/38)
 
 #### javascript
+- [ES8 was Released and here are its Main New Features ](https://hackernoon.com/es8-was-released-and-here-are-its-main-new-features-ee9c394adf66)
+- [Viscovery 如何從React Router v2 轉換至v4](https://medium.com/@WendellLiu/viscovery-%E5%A6%82%E4%BD%95%E5%BE%9Ereact-router-v2-%E8%BD%89%E6%8F%9B%E8%87%B3v4-ebcb0e418a8d)
+- [DOM 的事件傳遞機制：捕獲與冒泡](http://blog.techbridge.cc/2017/07/15/javascript-event-propagation/)
 - [Elements of JavaScript Style](https://medium.com/javascript-scene/elements-of-javascript-style-caa8821cb99f)
 - [該來理解 JavaScript 的原型鍊了](http://blog.techbridge.cc/2017/04/22/javascript-prototype/)
 - [JavaScript 操作瀏覽器歷史紀錄、修改網址與上一頁事件（SPA 必備）](https://coder.tw/?p=7243)
