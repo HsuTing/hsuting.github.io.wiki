@@ -30,3 +30,48 @@
 #### Use `relay`
 
 - Remember that you must add `id` to data.
+
+#### Make a subpage with `react-router`
+- pages.js
+```js
+export default [{
+  title: 'Home',
+  path: '/',
+  Component: HomeContainer
+}, {
+  title: 'Time tracker',
+  path: '/time-tracker/',
+  Component: TimeTrackerContainer,
+  pages: [{
+    title: 'Add',
+    path: '/',
+    Component: TimeTrackerTimer
+  }, {
+    title: 'Timer',
+    path: '/timer/',
+    Component: TimeTrackerTimer
+  }]  
+}];
+```
+
+- router
+```js
+const renderPages = (parentPages, prefix = '/') => {
+  const childRouter = Router({prefix});
+
+  parentPages.forEach(({pages, path}) => {
+    if(!pages)
+      return childRouter.get(path, (ctx, next) => reactRender(
+        <Index />, {
+          js: 'index',
+          ENV
+        }   
+      )(ctx, next));
+
+    return renderPages(pages, path.slice(0, -1));
+  }); 
+
+  router.addRoutes(childRouter.getRoutes());
+};
+renderPages(pages);
+```
