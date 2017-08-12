@@ -1,3 +1,6 @@
+#### Can not use `babel-polyfill` in `heroku`
+- Add `node`, `yarn`, `npm` version to `package.json`.
+
 #### Use `watchman` in `Heroku`
 
 - Add `https://github.com/jsteiner/heroku-buildpack-watchman` to Buildpack.
