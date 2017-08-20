@@ -44,6 +44,7 @@
 - [[POST] Introduction for 《Pokédex in CSS grid》](https://github.com/Rplus/rplus.github.io/issues/38)
 
 #### javascript
+- [一起用 JavaScript 來複習經典排序法吧！](http://blog.techbridge.cc/2017/08/19/sotring-algorithm/)
 - [ES8 was Released and here are its Main New Features ](https://hackernoon.com/es8-was-released-and-here-are-its-main-new-features-ee9c394adf66)
 - [Viscovery 如何從React Router v2 轉換至v4](https://medium.com/@WendellLiu/viscovery-%E5%A6%82%E4%BD%95%E5%BE%9Ereact-router-v2-%E8%BD%89%E6%8F%9B%E8%87%B3v4-ebcb0e418a8d)
 - [DOM 的事件傳遞機制：捕獲與冒泡](http://blog.techbridge.cc/2017/07/15/javascript-event-propagation/)
@@ -80,6 +81,7 @@
 - [GraphQL Mutations](https://medium.com/@HurricaneJames/graphql-mutations-fb3ad5ae73c4#.rc4y76kql)
 
 ## Back end
+- [架構師觀點: 你需要什麼樣的 CI / CD ?](http://columns.chicken-house.net/2017/08/05/what-cicd-do-you-need/)
 - [Python Web Flask 實戰開發教學 - 簡介與環境建置](http://blog.techbridge.cc/2017/06/03/python-web-flask101-tutorial-introduction-and-environment-setup/)
 - [我遇過的最難的 Cookie 問題](http://blog.techbridge.cc/2017/03/24/difficult-problem-of-cookie/)
 - [讓我們來談談 CSRF](http://blog.techbridge.cc/2017/02/25/csrf-introduction/)
