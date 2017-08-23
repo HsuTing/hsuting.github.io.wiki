@@ -1,3 +1,22 @@
+#### Use `sqlite3` in `travis`.
+```
+sudo: false 
+dist: trusty
+language: node_js
+node_js:
+  - "node"
+addons:
+  apt:
+    sources:
+    - sqlite3
+    - sourceline: 'ppa:travis-ci/sqlite3'
+branches:
+only:
+  - master
+cache:
+yarn: true
+```
+
 #### Can not use `babel-polyfill` in `heroku`
 - Add `node`, `yarn`, `npm` version to `package.json`.
 
