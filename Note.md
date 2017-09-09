@@ -145,6 +145,7 @@
 - [MyKAI](http://kasisto.com/mykai/)
 
 ## Security
+- [Got Your PW](https://gotyour.pw/resources.html)
 - [How to check if your Linux server is under DDOS Attack?](https://www.hivelocity.net/kb/how-to-check-if-your-linux-server-is-under-ddos-attack/)
 - [Web 資訊安全（Security）簡明入門教學指南](http://blog.kdchang.cc/2016/10/10/web-security-tutorial-introduction/)
 
