@@ -1,3 +1,5 @@
+#### Use keyPress not use keyDown for submit
+
 #### Use `sqlite3` in `travis`.
 ```
 sudo: false 
