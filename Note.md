@@ -10,6 +10,7 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [webpack production bundle 優化 (72x)](https://medium.com/@jackypan1989/webpack-production-bundle-%E5%84%AA%E5%8C%96-72x-cd6fe1e666b7)
 - [前端性能優化與 SEO](https://medium.com/@Negaihoshi/%E5%89%8D%E7%AB%AF%E6%80%A7%E8%83%BD%E5%84%AA%E5%8C%96%E8%88%87-seo-e7173108088f)
 - [Connect: behind the front-end experience](https://stripe.com/blog/connect-front-end-experience)
 - [Chrome Dev Tools 開發者工具實用功能整理](https://pjchender.blogspot.tw/2017/06/chrome-dev-tools.html)
@@ -82,6 +83,7 @@
 - [GraphQL Mutations](https://medium.com/@HurricaneJames/graphql-mutations-fb3ad5ae73c4#.rc4y76kql)
 
 ## Back end
+- [淺談 Hahow 藍綠部署](https://tech.hahow.in/%E6%B7%BA%E8%AB%87-hahow-%E8%97%8D%E7%B6%A0%E9%83%A8%E7%BD%B2-1c99d42336a9)
 - [架構師觀點: 你需要什麼樣的 CI / CD ?](http://columns.chicken-house.net/2017/08/05/what-cicd-do-you-need/)
 - [Python Web Flask 實戰開發教學 - 簡介與環境建置](http://blog.techbridge.cc/2017/06/03/python-web-flask101-tutorial-introduction-and-environment-setup/)
 - [我遇過的最難的 Cookie 問題](http://blog.techbridge.cc/2017/03/24/difficult-problem-of-cookie/)
