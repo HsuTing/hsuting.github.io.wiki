@@ -10,6 +10,7 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [反击爬虫，前端工程师的脑洞可以有多大？](http://litten.me/2017/07/09/prevent-spiders/)
 - [webpack production bundle 優化 (72x)](https://medium.com/@jackypan1989/webpack-production-bundle-%E5%84%AA%E5%8C%96-72x-cd6fe1e666b7)
 - [前端性能優化與 SEO](https://medium.com/@Negaihoshi/%E5%89%8D%E7%AB%AF%E6%80%A7%E8%83%BD%E5%84%AA%E5%8C%96%E8%88%87-seo-e7173108088f)
 - [Connect: behind the front-end experience](https://stripe.com/blog/connect-front-end-experience)
