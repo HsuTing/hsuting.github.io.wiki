@@ -29,6 +29,7 @@
 - [Saving the internet 2000 terabytes a day: fixing Font Awesome's fonts](https://pixelambacht.nl/2016/font-awesome-fixed/)
 
 #### html and css
+- [淺談大型 React 專案的 Code Splitting](https://medium.com/frochu/%E6%B7%BA%E8%AB%87%E5%A4%A7%E5%9E%8B-react-%E5%B0%88%E6%A1%88%E7%9A%84-code-splitting-8a258a13ac67)
 - [傾囊相授 ! MUKI 的 RWD 入門與實戰課程分享](http://muki.tw/tech/responsive-web-design/)
 - [CSS 魔術師 Houdini API 介紹](http://blog.techbridge.cc/2017/05/23/css-houdini/)
 - [與 CSS Grid 的第一次接觸](http://blog.techbridge.cc/2017/02/03/css-grid-intro/)
@@ -110,6 +111,7 @@
 - [Install MongoDB on Mac](https://gist.github.com/adamgibbons/cc7b263ab3d52924d83b)
 
 ## node.js
+- [如何编写一个 HTTP 反向代理服务器](http://morning.work/page/nodejs/simple-http-reverse-proxy.html)
 - [非同步程式碼之霧：Node.js 的事件迴圈與 EventEmitter](https://simeneer.blogspot.tw/2016/09/nodejs-eventemitter.html)
 - [[Node.js] 用 mocha 做單元測試並整合 Travis-CI](http://larry850806.github.io/2016/10/02/mocha-travis-ci/)
 
