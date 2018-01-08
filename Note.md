@@ -10,6 +10,8 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [How to use SVG as a Placeholder, and Other Image Loading Techniques
+](https://medium.freecodecamp.org/using-svg-as-placeholders-more-image-loading-techniques-bed1b810ab2c)
 - [反击爬虫，前端工程师的脑洞可以有多大？](http://litten.me/2017/07/09/prevent-spiders/)
 - [webpack production bundle 優化 (72x)](https://medium.com/@jackypan1989/webpack-production-bundle-%E5%84%AA%E5%8C%96-72x-cd6fe1e666b7)
 - [前端性能優化與 SEO](https://medium.com/@Negaihoshi/%E5%89%8D%E7%AB%AF%E6%80%A7%E8%83%BD%E5%84%AA%E5%8C%96%E8%88%87-seo-e7173108088f)
@@ -67,6 +69,7 @@
 - [5 Typical JavaScript Interview Exercises](https://www.sitepoint.com/5-typical-javascript-interview-exercises/)
 
 #### React
+- [React 性能優化大挑戰：一次理解 Immutable data 跟 shouldComponentUpdate](https://blog.techbridge.cc/2018/01/05/react-render-optimization/)
 - [談大型React app檔案架構](https://medium.com/@amdis.liu/large-react-app-file-structure-b8be5b1329df)
 - [React Universal Rendering Server 掛了怎麼辦？](https://blog.mz026.rocks/20170722/what-to-do-when-react-universal-server-down)
 - [React Conf 2017](https://hackmd.io/p/HJhD04uil#/)
