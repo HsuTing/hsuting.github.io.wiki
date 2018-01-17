@@ -127,6 +127,7 @@
 - [Docker —— 從入門到實踐](https://www.gitbook.com/book/philipzheng/docker_practice/details)
 
 ## Machine learning
+- [總結 2017 年 Google Brain 成果：機器學習的各種應用、開源都在這！](https://buzzorange.com/techorange/2018/01/15/google-brain-review-2017-part-1/)
 - [如何使用 Python 學習機器學習（Machine Learning）](http://blog.techbridge.cc/2017/04/08/how-to-mastering-machine-learning-with-python/)
 - [機器學習動手玩：給新手的教學](https://github.com/BirkhoffLee/have-fun-with-machine-learning-zhtw/blob/master/README_zh-tw.md)
 - [用俠盜獵車手來訓練 AI 開車成真](http://technews.tw/2017/01/13/using-grand-theft-auto-to-train-ai-how-to-drive/)
