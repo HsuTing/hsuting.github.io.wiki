@@ -10,6 +10,7 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [短网址(short URL)系统的原理及其实现](https://hufangyun.com/2017/short-url/)
 - [How to use SVG as a Placeholder, and Other Image Loading Techniques
 ](https://medium.freecodecamp.org/using-svg-as-placeholders-more-image-loading-techniques-bed1b810ab2c)
 - [反击爬虫，前端工程师的脑洞可以有多大？](http://litten.me/2017/07/09/prevent-spiders/)
