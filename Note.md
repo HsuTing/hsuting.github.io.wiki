@@ -72,6 +72,8 @@
 - [5 Typical JavaScript Interview Exercises](https://www.sitepoint.com/5-typical-javascript-interview-exercises/)
 
 #### React
+- [webpack performance](https://developers.google.com/web/fundamentals/performance/webpack/)
+- [The Right Way to Test React Components](https://medium.freecodecamp.org/the-right-way-to-test-react-components-548a4736ab22)
 - [React 性能優化大挑戰：一次理解 Immutable data 跟 shouldComponentUpdate](https://blog.techbridge.cc/2018/01/05/react-render-optimization/)
 - [談大型React app檔案架構](https://medium.com/@amdis.liu/large-react-app-file-structure-b8be5b1329df)
 - [React Universal Rendering Server 掛了怎麼辦？](https://blog.mz026.rocks/20170722/what-to-do-when-react-universal-server-down)
