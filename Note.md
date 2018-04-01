@@ -34,6 +34,7 @@
 - [Saving the internet 2000 terabytes a day: fixing Font Awesome's fonts](https://pixelambacht.nl/2016/font-awesome-fixed/)
 
 #### html and css
+- [30 Seconds of CSS](https://atomiks.github.io/30-seconds-of-css/)
 - [淺談大型 React 專案的 Code Splitting](https://medium.com/frochu/%E6%B7%BA%E8%AB%87%E5%A4%A7%E5%9E%8B-react-%E5%B0%88%E6%A1%88%E7%9A%84-code-splitting-8a258a13ac67)
 - [傾囊相授 ! MUKI 的 RWD 入門與實戰課程分享](http://muki.tw/tech/responsive-web-design/)
 - [CSS 魔術師 Houdini API 介紹](http://blog.techbridge.cc/2017/05/23/css-houdini/)
