@@ -10,6 +10,7 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [览器渲染详细过程：重绘、重排和composite只是冰山一角](https://chuckliu.me/#!/posts/58ea6af15dc1822fa9a57274)
 - [fb lib 解析](http://schifred.iteye.com/category/368882)
 - [看清楚真正的 Webpack 插件](https://zoumiaojiang.com/article/what-is-real-webpack-plugin/)
 - [短网址(short URL)系统的原理及其实现](https://hufangyun.com/2017/short-url/)
