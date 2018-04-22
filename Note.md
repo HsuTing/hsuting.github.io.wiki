@@ -74,6 +74,7 @@
 - [5 Typical JavaScript Interview Exercises](https://www.sitepoint.com/5-typical-javascript-interview-exercises/)
 
 #### React
+- [关于PureComponent对性能影响的一些探究](https://zhuanlan.zhihu.com/p/34804173)
 - [webpack performance](https://developers.google.com/web/fundamentals/performance/webpack/)
 - [The Right Way to Test React Components](https://medium.freecodecamp.org/the-right-way-to-test-react-components-548a4736ab22)
 - [React 性能優化大挑戰：一次理解 Immutable data 跟 shouldComponentUpdate](https://blog.techbridge.cc/2018/01/05/react-render-optimization/)
