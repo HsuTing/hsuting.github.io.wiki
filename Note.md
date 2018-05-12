@@ -74,6 +74,7 @@
 - [5 Typical JavaScript Interview Exercises](https://www.sitepoint.com/5-typical-javascript-interview-exercises/)
 
 #### React
+- [React 中常见的动画实现方式](https://tech.youzan.com/react-animations/)
 - [关于PureComponent对性能影响的一些探究](https://zhuanlan.zhihu.com/p/34804173)
 - [webpack performance](https://developers.google.com/web/fundamentals/performance/webpack/)
 - [The Right Way to Test React Components](https://medium.freecodecamp.org/the-right-way-to-test-react-components-548a4736ab22)
@@ -147,6 +148,8 @@
 - [MIT人工智能算法披露：我们如何用 200 万张图片预见 1.5 秒后的世界？](http://www.leiphone.com/news/201611/45MjyaIhqRo8AbFg.html)
 
 ## Bot
+- [來寫個氣象機器人吧！(Part 1)](https://blog.techbridge.cc/2018/05/10/lets-build-weather-bot-1/)
+
 #### Line bot
 
 - [透過 Imgur api 及 Google Cloud Functions 架構超簡易 Line 回圖機器人, 連圖片流量費用都省了！](https://simonhsu.blog/2017/04/06/%E9%80%8F%E9%81%8E-imgur-api-%E5%8F%8A-google-cloud-functions-%E6%9E%B6%E6%A7%8B%E8%B6%85%E7%B0%A1%E6%98%93-line-%E5%9B%9E%E5%9C%96%E6%A9%9F%E5%99%A8%E4%BA%BA-%E9%80%A3%E5%9C%96%E7%89%87%E6%B5%81/)
