@@ -10,6 +10,10 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [一起來了解 Javascript 中的 Proxy 與 Reflect](https://blog.techbridge.cc/2018/05/27/js-proxy-reflect/)
+- [TestCafe 自動化端對端測試工具
+](https://medium.com/@nightspirit622/testcafe-%E8%87%AA%E5%8B%95%E5%8C%96%E7%AB%AF%E5%B0%8D%E7%AB%AF%E6%B8%AC%E8%A9%A6%E5%B7%A5%E5%85%B7-bac1b843c6e5)
+- [Js面试算法](https://www.liayal.com/article/5ac46c20a6cf4e67bc05c9f40)
 - [览器渲染详细过程：重绘、重排和composite只是冰山一角](https://chuckliu.me/#!/posts/58ea6af15dc1822fa9a57274)
 - [fb lib 解析](http://schifred.iteye.com/category/368882)
 - [看清楚真正的 Webpack 插件](https://zoumiaojiang.com/article/what-is-real-webpack-plugin/)
