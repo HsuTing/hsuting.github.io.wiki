@@ -10,6 +10,7 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [Under-the-hood-ReactJS](https://bogdan-lyashenko.github.io/Under-the-hood-ReactJS/stack/languages/chinese/book/)
 - [一起來了解 Javascript 中的 Proxy 與 Reflect](https://blog.techbridge.cc/2018/05/27/js-proxy-reflect/)
 - [TestCafe 自動化端對端測試工具
 ](https://medium.com/@nightspirit622/testcafe-%E8%87%AA%E5%8B%95%E5%8C%96%E7%AB%AF%E5%B0%8D%E7%AB%AF%E6%B8%AC%E8%A9%A6%E5%B7%A5%E5%85%B7-bac1b843c6e5)
