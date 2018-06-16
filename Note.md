@@ -59,6 +59,8 @@
 - [[POST] Introduction for 《Pokédex in CSS grid》](https://github.com/Rplus/rplus.github.io/issues/38)
 
 #### javascript
+- [从0到1手写一个vuejs](https://feclub.cn/post/content/vuejs_susshine)
+- [现代 js 框架存在的根本原因](https://www.zcfy.cc/article/the-deepest-reason-why-modern-javascript-frameworks-exist)
 - [一起用 JavaScript 來複習經典排序法吧！](http://blog.techbridge.cc/2017/08/19/sotring-algorithm/)
 - [ES8 was Released and here are its Main New Features ](https://hackernoon.com/es8-was-released-and-here-are-its-main-new-features-ee9c394adf66)
 - [Viscovery 如何從React Router v2 轉換至v4](https://medium.com/@WendellLiu/viscovery-%E5%A6%82%E4%BD%95%E5%BE%9Ereact-router-v2-%E8%BD%89%E6%8F%9B%E8%87%B3v4-ebcb0e418a8d)
@@ -102,6 +104,7 @@
 - [GraphQL Mutations](https://medium.com/@HurricaneJames/graphql-mutations-fb3ad5ae73c4#.rc4y76kql)
 
 ## Back end
+- [In MySQL, never use “utf8”. Use “utf8mb4”.](https://medium.com/@adamhooper/in-mysql-never-use-utf8-use-utf8mb4-11761243e434)
 - [理解JWT的使用场景和优劣](https://www.cnkirito.moe/2018/04/20/jwt-learn-3/)
 - [淺談 Hahow 藍綠部署](https://tech.hahow.in/%E6%B7%BA%E8%AB%87-hahow-%E8%97%8D%E7%B6%A0%E9%83%A8%E7%BD%B2-1c99d42336a9)
 - [架構師觀點: 你需要什麼樣的 CI / CD ?](http://columns.chicken-house.net/2017/08/05/what-cicd-do-you-need/)
