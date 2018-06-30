@@ -81,6 +81,7 @@
 - [5 Typical JavaScript Interview Exercises](https://www.sitepoint.com/5-typical-javascript-interview-exercises/)
 
 #### React
+- [進階 React Component Patterns 筆記（上）](https://blog.techbridge.cc/2018/06/27/advanced-react-component-patterns-note/)
 - [React 中常见的动画实现方式](https://tech.youzan.com/react-animations/)
 - [关于PureComponent对性能影响的一些探究](https://zhuanlan.zhihu.com/p/34804173)
 - [webpack performance](https://developers.google.com/web/fundamentals/performance/webpack/)
