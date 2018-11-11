@@ -10,6 +10,8 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [我知道你懂 hoisting，可是你了解到多深？](https://blog.techbridge.cc/2018/11/10/javascript-hoisting/)
+- [移動端瀏覽器 ：當 Touch Event 與 Mouse Event 同時存在的時候](https://medium.com/frochu/touch-and-mouse-together-76fb69114c04)
 - [前端重构范式之 position](https://scala.cool/2018/09/febible-position-layout/)
 - [Airbnb 爱彼迎房源详情页中的 React 性能优化](https://zhuanlan.zhihu.com/p/44404836)
 - [Under-the-hood-ReactJS](https://bogdan-lyashenko.github.io/Under-the-hood-ReactJS/stack/languages/chinese/book/)
