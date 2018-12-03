@@ -231,6 +231,7 @@ Use to edit `sqlite`.
 Use to test api server.
 
 ## Other
+- [Kubernetes 與 minikube 入門教學](https://blog.techbridge.cc/2018/12/01/kubernetes101-introduction-tutorial/)
 - [How Much Should I Charge](http://www.njcreatives.org/how_much_should_i_charge/)
 - [接案！我要怎麼報價？](https://blog.akanelee.me/2017/06/15/how-to-calculate-your-offer/)
 - [循序漸進理解 HTTP Cache 機制](http://blog.techbridge.cc/2017/06/17/cache-introduction/)
