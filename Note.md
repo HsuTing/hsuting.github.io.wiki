@@ -10,6 +10,8 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [一起探討 Micro Frontends 的世界](https://blog.techbridge.cc/2019/01/12/micro-frontends-concept/)
+- [详解Object.create(null)](https://juejin.im/post/5acd8ced6fb9a028d444ee4e)
 - [我知道你懂 hoisting，可是你了解到多深？](https://blog.techbridge.cc/2018/11/10/javascript-hoisting/)
 - [移動端瀏覽器 ：當 Touch Event 與 Mouse Event 同時存在的時候](https://medium.com/frochu/touch-and-mouse-together-76fb69114c04)
 - [前端重构范式之 position](https://scala.cool/2018/09/febible-position-layout/)
@@ -85,6 +87,7 @@
 - [5 Typical JavaScript Interview Exercises](https://www.sitepoint.com/5-typical-javascript-interview-exercises/)
 
 #### React
+- [HOC 與Render Props，談我從她們身上學到什麼](https://medium.com/frochu/hoc-%E8%88%87renderprops-%E8%AB%87%E6%88%91%E5%BE%9E%E5%A5%B9%E5%80%91%E8%BA%AB%E4%B8%8A%E5%AD%B8%E5%88%B0%E4%BB%80%E9%BA%BC-2681ab4cc453?fbclid=IwAR2g7AehClEuVdEcaBU4TYIR4E4E5nxCbfqpqDrF3kDOXram_0ER_u-dSlQ)
 - [進階 React Component Patterns 筆記（上）](https://blog.techbridge.cc/2018/06/27/advanced-react-component-patterns-note/)
 - [React 中常见的动画实现方式](https://tech.youzan.com/react-animations/)
 - [关于PureComponent对性能影响的一些探究](https://zhuanlan.zhihu.com/p/34804173)
