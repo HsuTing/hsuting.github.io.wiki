@@ -10,6 +10,7 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [网站优化实战](http://jartto.wang/2019/02/16/web-optimization/)
 - [React Hooks API ⎯ 不只是 useState 或 useEffect](https://medium.com/@yanglin_68397/react-hooks-api-%E4%B8%8D%E5%8F%AA%E6%98%AF-usestate-%E6%88%96-useeffect-57ebc46b3f61)
 - [一次搞懂單元測試、整合測試、端對端測試之間的差異](https://blog.miniasp.com/post/2019/02/18/Unit-testing-Integration-testing-e2e-testing)
 - [企鹅辅导课程详情页毫秒开的秘密 - PWA 直出](https://cloud.tencent.com/developer/article/1367662)
