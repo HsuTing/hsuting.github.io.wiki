@@ -1,5 +1,8 @@
 # Notes
 
+- [npm trends](https://www.npmtrends.com/)
+- [web dev](https://web.dev/)
+
 ## App
 - [在 Android 中集成 React Native 的经验分享](http://tech.glowing.com/cn/react_native_practice_on_android/)
 - [From React to React Native](https://ssarcandy.tw/2017/02/02/from-react-to-react-native/index.html)
