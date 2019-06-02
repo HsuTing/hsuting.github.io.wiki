@@ -4,6 +4,8 @@
 - [web dev](https://web.dev/)
 
 ## App
+- [如何使用 Python 和 Locust 進行 Load testing 入門教學)(https://blog.techbridge.cc/2019/05/29/how-to-use-python-locust-to-do-load-testing/)
+- [HTTP/3 傳輸協議 - QUIC 原理簡介](https://medium.com/@chester.yw.chu/http-3-%E5%82%B3%E8%BC%B8%E5%8D%94%E8%AD%B0-quic-%E7%B0%A1%E4%BB%8B-5f8806d6c8cd)
 - [在 Android 中集成 React Native 的经验分享](http://tech.glowing.com/cn/react_native_practice_on_android/)
 - [From React to React Native](https://ssarcandy.tw/2017/02/02/from-react-to-react-native/index.html)
 - [從0到100打造一個 React Native boilerplate](https://www.gitbook.com/book/noootown/deeperience-react-native-boilerplate/details)
