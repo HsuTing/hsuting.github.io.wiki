@@ -124,6 +124,7 @@
 - [GraphQL Mutations](https://medium.com/@HurricaneJames/graphql-mutations-fb3ad5ae73c4#.rc4y76kql)
 
 ## Back end
+- [学会用数据库的方式思考 SQL 是如何执行的](https://www.infoq.cn/article/t-JqP7vrgPJkk9RFZWrz)
 - [In MySQL, never use “utf8”. Use “utf8mb4”.](https://medium.com/@adamhooper/in-mysql-never-use-utf8-use-utf8mb4-11761243e434)
 - [理解JWT的使用场景和优劣](https://www.cnkirito.moe/2018/04/20/jwt-learn-3/)
 - [淺談 Hahow 藍綠部署](https://tech.hahow.in/%E6%B7%BA%E8%AB%87-hahow-%E8%97%8D%E7%B6%A0%E9%83%A8%E7%BD%B2-1c99d42336a9)
