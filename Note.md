@@ -18,6 +18,7 @@
 - [一看就懂的 React Native + Firebase Mobile App 入門教學](http://blog.techbridge.cc/2016/09/10/react-native-redux-android-firebase/)
 
 ## Front end
+- [CDS2019 Next-generation web styling 整理介紹](https://blog.techbridge.cc/2019/12/30/cds2019-next-generation-web-styling-%E6%95%B4%E7%90%86%E4%BB%8B%E7%B4%B9/)
 - [Deep dive: How do React hooks really work?](https://www.netlify.com/blog/2019/03/11/deep-dive-how-do-react-hooks-really-work/)
 - [[CSS] 關於 Grid Layout 的使用姿勢](https://blog.hinablue.me/css-grid-layout/)
 - [Web Performance 101](https://3perf.com/talks/web-perf-101/)
