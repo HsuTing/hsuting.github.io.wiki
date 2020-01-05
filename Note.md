@@ -147,6 +147,7 @@
 - [Restful API 中的错误处理](http://scarletsky.github.io/2016/11/30/error-handling-in-restful-api/)
 
 #### GraphQL
+- [深入淺出 GraphQL Pagination 實作](https://jiepeng.me/2019/12/06/learning-how-to-implement-graphql-pagination)
 - [A BEGINNER'S GUIDE TO RELAY MUTATIONS](http://blog.pathgather.com/blog/a-beginners-guide-to-relay-mutations)
 - [Introduction to GraphQL](http://graphql.org/learn/)
 - [如何實作 GraphQL API](https://rhadow.github.io/2015/09/07/graphql-server-with-mongoose/)
