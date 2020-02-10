@@ -132,6 +132,7 @@
 - [GraphQL Mutations](https://medium.com/@HurricaneJames/graphql-mutations-fb3ad5ae73c4#.rc4y76kql)
 
 ## Back end
+- [簡明 SQL 資料庫語法入門教學](https://blog.techbridge.cc/2020/02/09/sql-basic-tutorial/)
 - [GraphQL vs. REST: What’s The Advantage?](https://www.manifold.co/blog/graphql-vs-rest-whats-the-advantage)
 - [学会用数据库的方式思考 SQL 是如何执行的](https://www.infoq.cn/article/t-JqP7vrgPJkk9RFZWrz)
 - [In MySQL, never use “utf8”. Use “utf8mb4”.](https://medium.com/@adamhooper/in-mysql-never-use-utf8-use-utf8mb4-11761243e434)
