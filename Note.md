@@ -7,6 +7,7 @@
 - [EternalTerminal](https://github.com/MisterTea/EternalTerminal)
 
 ## App
+- [覺得 JavaScript function 很有趣的我是不是很奇怪](https://blog.techbridge.cc/2020/04/18/javascript-function-is-awesome-and-i-love-it/)
 - [如何提升你的程式可讀性之實務技巧（一）](https://blog.niclin.tw/2020/02/29/readable-code-1/)
 - [如何使用 Python 和 Locust 進行 Load testing 入門教學](https://blog.techbridge.cc/2019/05/29/how-to-use-python-locust-to-do-load-testing/)
 - [HTTP/3 傳輸協議 - QUIC 原理簡介](https://medium.com/@chester.yw.chu/http-3-%E5%82%B3%E8%BC%B8%E5%8D%94%E8%AD%B0-quic-%E7%B0%A1%E4%BB%8B-5f8806d6c8cd)
