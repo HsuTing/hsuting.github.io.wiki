@@ -135,6 +135,7 @@
 - [GraphQL Mutations](https://medium.com/@HurricaneJames/graphql-mutations-fb3ad5ae73c4#.rc4y76kql)
 
 ## Back end
+- [SQL 檢視表、常用函式與集合運算入門教學](https://blog.techbridge.cc/2020/07/27/sql-function-tutorial/)
 - [聽說不能用明文存密碼，那到底該怎麼存？](https://medium.com/starbugs/how-to-store-password-in-database-sefely-6b20f48def92)
 - [AWS EKS 使用 ALB + IP mode 來減少 Inter-AZ 的流量費](https://medium.com/@chihchinag/aws-eks-%E4%BD%BF%E7%94%A8-alb-ip-mode-%E4%BE%86%E6%B8%9B%E5%B0%91-inter-az-%E7%9A%84%E6%B5%81%E9%87%8F%E8%B2%BB-d886a8ae6c)
 - [簡明 SQL 資料庫語法入門教學](https://blog.techbridge.cc/2020/02/09/sql-basic-tutorial/)
