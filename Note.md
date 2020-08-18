@@ -6,6 +6,7 @@
 - [web testing connect](https://github.com/mcollina/autocannon)
 - [EternalTerminal](https://github.com/MisterTea/EternalTerminal)
 - [podcasts](https://podcasts.dalestillman.com/)
+- [sourcerer](https://sourcerer.io/hsuting)
 
 ## App
 - [一個通用 Web 應用架構](https://samkuo.me/post/2020/05/generic-web-software-architecture/)
